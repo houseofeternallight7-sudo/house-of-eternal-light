@@ -1,1 +1,1 @@
-# house-of-eternal-light
+HOUSE OF ETERNAL LIGHT
